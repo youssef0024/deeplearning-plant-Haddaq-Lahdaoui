@@ -1,5 +1,5 @@
-j´ai supprimé le dossier data qui contient les images d´entrainement et de testes ( data/train et data/val ) car c´est tres lourd pour un depot github
+J´ai supprimé le dossier data qui contient les images d´entrainement et de testes ( data/train et data/val ) car c´est très lourd pour un dépôt github
 
-mais l'app.py marche imdépedament du code d´entrainement 
+Mais l'app.py marche imdépedament du code d´entrainement 
 
-créez votre propre venv , installez les requirements , et executez la cmd : streamlit run app.py ou python -m streamlit run app.py 
+Créez votre propre venv , installez les requirements , et executez la cmd : streamlit run app.py ou python -m streamlit run app.py 

@@ -1,0 +1,39 @@
+{
+  "Tomato_Bacterial_spot": {
+    "precision": 0.9638009049773756,
+    "recall": 1.0,
+    "f1-score": 0.9815668202764977,
+    "support": 426.0
+  },
+  "Tomato_Early_blight": {
+    "precision": 0.9888268156424581,
+    "recall": 0.885,
+    "f1-score": 0.9340369393139841,
+    "support": 200.0
+  },
+  "Tomato_healthy": {
+    "precision": 0.9845679012345679,
+    "recall": 1.0,
+    "f1-score": 0.9922239502332815,
+    "support": 319.0
+  },
+  "Tomato_Late_blight": {
+    "precision": 0.9842931937172775,
+    "recall": 0.9842931937172775,
+    "f1-score": 0.9842931937172775,
+    "support": 382.0
+  },
+  "accuracy": 0.9781461944235117,
+  "macro avg": {
+    "precision": 0.9803722038929198,
+    "recall": 0.9673232984293193,
+    "f1-score": 0.9730302258852602,
+    "support": 1327.0
+  },
+  "weighted avg": {
+    "precision": 0.9784639857895108,
+    "recall": 0.9781461944235117,
+    "f1-score": 0.9777500327241911,
+    "support": 1327.0
+  }
+}

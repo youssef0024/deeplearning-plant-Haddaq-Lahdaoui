@@ -1,0 +1,12 @@
+tensorflow>=2.10.0
+streamlit>=1.28.0
+opencv-python
+pillow
+scikit-learn
+matplotlib
+pandas
+openpyxl
+numpy
+seaborn
+plotly
+streamlit-extras
